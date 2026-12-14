@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="coffeeMachinesSystem">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="lastUpdate" type="xs:dateTime"/>
+                <xs:element name="machines" type="MachinesType"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Radice -->
+    <xs:complexType name="MachinesType">
+        <xs:sequence>
+            <xs:element name="machine" type="MachineType" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Singola Macchina -->
+    <xs:complexType name="MachineType">
+        <xs:sequence>
+            <xs:element name="id" type="MachineIDType"/>
+            <xs:element name="location" type="xs:string"/>
+            <xs:element name="model" type="ModelType"/>
+            <xs:element name="status" type="StatusType"/>
+            <xs:element name="supplies" type="SuppliesType"/>
+            <xs:element name="faults" type="FaultsType"/>
+            <xs:element name="lastMaintenance" type="xs:date"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- ID Macchina -->
+    <xs:simpleType name="MachineIDType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="DIST[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Modello Macchina -->
+    <xs:simpleType name="ModelType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="Coffee Pro Deluxe"/>
+            <xs:enumeration value="Coffee Pro Standard"/>
+            <xs:enumeration value="Coffee Basic"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Stato Macchina -->
+    <xs:simpleType name="StatusType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="active"/>
+            <xs:enumeration value="inactive"/>
+            <xs:enumeration value="maintenance"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Forniture -->
+    <xs:complexType name="SuppliesType">
+        <xs:sequence>
+            <xs:element name="caffe" type="PercentageType"/>
+            <xs:element name="latte" type="PercentageType"/>
+            <xs:element name="cioccolato" type="PercentageType"/>
+            <xs:element name="zucchero" type="PercentageType"/>
+            <xs:element name="bicchieri" type="PercentageType"/>
+            <xs:element name="acqua" type="PercentageType"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:simpleType name="PercentageType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="0"/>
+            <xs:maxInclusive value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Guasti -->
+    <xs:complexType name="FaultsType">
+        <xs:sequence>
+            <xs:element name="fault" type="FaultType" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Singolo Guasto -->
+    <xs:complexType name="FaultType">
+        <xs:sequence>
+            <xs:element name="code" type="xs:string"/>
+            <xs:element name="description" type="xs:string"/>
+            <xs:element name="severity" type="SeverityType"/>
+            <xs:element name="timestamp" type="xs:dateTime"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:simpleType name="SeverityType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="low"/>
+            <xs:enumeration value="medium"/>
+            <xs:enumeration value="high"/>
+            <xs:enumeration value="critical"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>

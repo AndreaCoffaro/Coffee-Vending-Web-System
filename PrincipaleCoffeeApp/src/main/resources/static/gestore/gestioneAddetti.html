@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestione Addetti - Coffee cApp UniPA</title>
+    <link rel="stylesheet" href="/assets/css/common.css">
+    <link rel="stylesheet" href="/assets/css/manager.css">
+</head>
+<body class="dashboard-body">
+<div class="dashboard-container">
+
+    <header class="dashboard-header">
+        <div class="header-left">
+            <div class = "logo-flex">
+                <svg class="logo-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M144 32S94.11 69.4 96 96c1.604 22.57 44.375 25.665 48 48 1.91 11.772-16 32-16 32s48-25.373 48-48-42.8-25.978-48-48c-3.875-16.414 16-48 16-48zm80 0s-49.89 37.4-48 64c1.604 22.57 44.375 25.665 48 48 1.91 11.772-16 32-16 32s48-25.373 48-48-42.8-25.978-48-48c-3.875-16.414 16-48 16-48zm80 0s-49.89 37.4-48 64c1.604 22.57 44.375 25.665 48 48 1.91 11.772-16 32-16 32s48-25.373 48-48-42.8-25.978-48-48c-3.875-16.414 16-48 16-48zM73.293 201c1.43 63.948 18.943 179.432 74.707 238h152c55.764-58.568 73.278-174.052 74.707-238H73.293zm319.598.445c-.186 9.152-.652 19.252-1.472 30.057C419.312 235.162 441 259.142 441 288c0 31.374-25.626 57-57 57-4.387 0-8.656-.517-12.764-1.465-2.912 9.62-6.176 19.165-9.84 28.51C368.602 373.97 376.176 375 384 375c48.155 0 87-38.845 87-87 0-45.153-34.153-82.12-78.11-86.555zM42.763 457c1.507 5.193 3.854 11.2 6.955 16.37 2.637 4.394 5.69 8.207 8.428 10.58C60.882 486.32 63 487 64 487h320c1 0 3.118-.678 5.855-3.05 2.738-2.373 5.79-6.186 8.428-10.58 3.1-5.17 5.448-11.177 6.955-16.37H42.762z"/></svg>
+                <h1>
+                    CoffeeApp
+                </h1>
+            </div>
+        </div>
+
+        <!-- Credenziali Gestore -->
+        <div class="gestore-info">
+            <div class="gestore-avatar">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </div>
+            <div class="gestore-details">
+                <div class="gestore-name" id="gestoreNomeCompleto">Caricamento...</div>
+                <div class="gestore-username" id="gestoreUsername">@username</div>
+            </div>
+        </div>
+
+        <button class="btn-logout">Esci</button>
+    </header>
+
+        <nav class="dashboard-nav">
+            <div class="nav-header">
+                <div>
+                    <h1>
+                        <svg class="nav-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M12 1v6m0 6v6m8.66-15.66l-4.24 4.24m-4.24 4.24l-4.24 4.24M23 12h-6m-6 0H1m17.66 8.66l-4.24-4.24m-4.24-4.24l-4.24-4.24"></path>
+                        </svg>
+                        Pannello Addetti
+                    </h1>
+                    <p>Sistema di gestione degli addetti</p>
+                </div>
+
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="gestioneAddetti.html" class="nav-link active">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                        Gestione Addetti
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="gestioneDistributori.html" class="nav-link">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                        Gestione Distributori
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="statoMacchine.html" class="nav-link">
+                        <svg class="nav-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="20" x2="12" y2="10"></line>
+                            <line x1="18" y1="20" x2="18" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="16"></line>
+                        </svg>
+                        Stato Macchine
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+
+        <!-- Aggiungi Nuovo Addetto -->
+        <div class="card">
+            <h3>
+                <svg class="section-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 8px;">
+                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                Aggiungi Nuovo Addetto
+            </h3>
+            <form id="add-staff-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="staff-name">Nome</label>
+                        <input type="text" id="staff-name" placeholder="es. Mario" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="staff-surname">Cognome</label>
+                        <input type="text" id="staff-surname" placeholder="es. Rossi" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="staff-email">Email</label>
+                        <input type="email" id="staff-email" placeholder="es. mario.rossi@unipa.it" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="staff-phone">Telefono</label>
+                        <input type="tel" id="staff-phone" placeholder="es. +39 333 1234567" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="staff-password">Password</label>
+                        <div style="position: relative;">
+                            <input type="password" id="staff-password" placeholder="••••••••" required minlength="6">
+                            <span class="toggle-password" onclick="togglePasswordStaff('staff-password')" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer; color: #d4af37;">
+                                <svg id="eye-icon-staff-password" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                </svg>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="staff-zone">Zona Assegnata</label>
+                        <input type="text" id="staff-zone" placeholder="es. Zona A - Edificio 1" required>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel">Annulla</button>
+                    <button type="submit" class="btn-primary">Aggiungi Addetto</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Staff List -->
+        <div class="card">
+            <h3>
+                <svg class="nav-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M12 2v2m0 16v2M6.34 6.34l-1.41-1.41m14.14 14.14l-1.41-1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41m14.14-14.14l-1.41 1.41"></path>
+                </svg>
+                Addetti Manutenzione
+            </h3>
+            <div id="staff-cards-container" class="staff-cards-grid">
+                <!-- Le card verranno popolate dinamicamente -->
+            </div>
+        </div>
+    </main>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+    // Funzione per mostrare/nascondere password (uniforme con login)
+    function togglePasswordStaff(inputId) {
+        const input = document.getElementById(inputId);
+        const icon = document.getElementById('eye-icon-' + inputId);
+
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.innerHTML = '<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path><line x1="1" y1="1" x2="23" y2="23"></line>';
+        } else {
+            input.type = 'password';
+            icon.innerHTML = '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle>';
+        }
+    }
+</script>
+<script src="/assets/js/gestioneJS/gestioneAddetti.js"></script>
+</body>
+</html>

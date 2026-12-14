@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<maintenanceStaff>
+    <staff>
+        <member>
+            <id>MAN001</id>
+            <name>Andrea Bianchi</name>
+            <username>g.bianchi</username>
+            <email>giuseppe.bianchi@unipa.it</email>
+            <phone>+39 333 1111111</phone>
+            <zone>Zona A</zone>
+            <status>active</status>
+        </member>
+        <member>
+            <id>MAN002</id>
+            <name>Laura Ferrari</name>
+            <username>l.ferrari</username>
+            <email>laura.ferrari@unipa.it</email>
+            <phone>+39 333 2222222</phone>
+            <zone>Zona B</zone>
+            <status>active</status>
+        </member>
+        <member>
+            <id>MAN003</id>
+            <name>Marco Esposito</name>
+            <username>m.esposito</username>
+            <email>marco.esposito@unipa.it</email>
+            <phone>+39 333 3333333</phone>
+            <zone>Zona C</zone>
+            <status>active</status>
+        </member>
+        <member>
+            <id>MAN004</id>
+            <name>Francesca Romano</name>
+            <username>f.romano</username>
+            <email>francesca.romano@unipa.it</email>
+            <phone>+39 333 4444444</phone>
+            <zone>Tutte le zone</zone>
+            <status>active</status>
+        </member>
+        <member>
+            <id>MAN005</id>
+            <name>Antonio Greco</name>
+            <username>a.greco</username>
+            <email>antonio.greco@unipa.it</email>
+            <phone>+39 333 5555555</phone>
+            <zone>Zona A</zone>
+            <status>inactive</status>
+        </member>
+        <member>
+            <id>MAN006</id>
+            <name>Sofia Conti</name>
+            <username>s.conti</username>
+            <email>sofia.conti@unipa.it</email>
+            <phone>+39 333 6666666</phone>
+            <zone>Zona B</zone>
+            <status>active</status>
+        </member>
+    </staff>
+</maintenanceStaff>
+

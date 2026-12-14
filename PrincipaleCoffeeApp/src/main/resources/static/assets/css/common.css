@@ -1,0 +1,384 @@
+/* RESET E BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #d4af37;
+    font-size: 40px;
+}
+
+h3 {
+    color: #d4af37;
+}
+
+div h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d4af37;
+}
+
+/* SCHERMATA LOGIN */
+.login-container {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(212, 175, 55, 0.2);
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.type-login {
+    font-weight: bold;
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.btn-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.5);
+    background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%);
+}
+
+.forgot-text {
+    text-align: right;
+    color: #c9a961;
+    font-size: 14px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.forgot-text:hover {
+    text-decoration: underline;
+    color: #d4af37;
+}
+
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #c9a961;
+    font-size: 14px;
+}
+
+.register-link a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+    color: #f4d03f;
+    cursor: pointer;
+}
+
+.scritta-logo {
+    text-align: center;
+    color: #d4af37;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.logo-flexrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo-icon {
+    width: 80px;
+    height: 80px;
+    fill: #d4af37;
+    padding-bottom: 10px;
+    filter: drop-shadow(0 2px 4px rgba(212, 175, 55, 0.3));
+}
+
+.logo-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* DASHBOARD */
+.dashboard-body {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    display: block;
+    padding: 0;
+}
+
+.dashboard-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.dashboard-header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.gestore-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(212, 175, 55, 0.1);
+    padding: 10px 18px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.gestore-avatar {
+    width: 42px;
+    height: 42px;
+    background: rgba(212, 175, 55, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(212, 175, 55, 0.5);
+}
+
+.gestore-avatar svg {
+    stroke: #d4af37;
+}
+
+.gestore-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.gestore-name {
+    color: #d4af37;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.gestore-username {
+    color: rgba(212, 175, 55, 0.7);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.personal-data {
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    margin-bottom: 25px;
+    transition: box-shadow 0.3s ease;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.user-details {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 20px;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 18px 25px;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(212, 175, 55, 0.05) 100%);
+    box-shadow: inset 0 0 8px rgba(212, 175, 55, 0.1);
+    flex-wrap: wrap;
+}
+
+.user-details p {
+    margin: 0;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #d4af37;
+    border-right: 1px solid rgba(212, 175, 55, 0.3);
+    flex: 1;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-details p:last-child {
+    border-right: none;
+}
+
+.user-details .username {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.user-details .credit {
+    font-size: 20px;
+    font-weight: 500;
+    color: #f4d03f;
+}
+
+/* FORMS */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: #DAAF37;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    font-size: 16px;
+    color: #1a1a1a;
+    background: white;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #333;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+/* BOTTONI */
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-logout {
+    padding: 10px 20px;
+    background: rgba(212, 175, 55, 0.2);
+    color: #d4af37;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.btn-logout:hover {
+    background: rgba(212, 175, 55, 0.3);
+    border-color: rgba(212, 175, 55, 0.5);
+}
+
+/* STATUS BADGE */
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    display: inline-block;
+}
+
+.status-badge.active {
+    background: rgba(34, 197, 94, 0.2);
+    color: #22c55e;
+    border: 1px solid rgba(34, 197, 94, 0.4);
+}
+
+.status-badge.inactive {
+    background: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.status-badge.maintenance {
+    background: rgba(212, 175, 55, 0.2);
+    color: #d4af37;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.btn-primary {
+    padding: 14px 24px;
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a1a;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.5);
+    background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%);
+}
+
+.btn-secondary {
+    padding: 14px 24px;
+    background: transparent;
+    color: #d4af37;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+    background: rgba(212, 175, 55, 0.1);
+    border-color: #f4d03f;
+    color: #f4d03f;
+}
+
+/* CLASSI UTILITY */
+.supply-high {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.supply-medium {
+    color: #f4d03f;
+    font-weight: bold;
+}
+
+.supply-low {
+    color: #c9a961;
+    font-weight: bold;
+}
+

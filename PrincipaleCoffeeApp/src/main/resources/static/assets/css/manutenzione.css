@@ -1,0 +1,508 @@
+/* SEZIONI DASHBOARD MANUTENZIONE */
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+section h2 {
+    color: #d4af37;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #d4af37;
+}
+
+/* INFORMAZIONI DISTRIBUTORE */
+.status-section > p {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(212, 175, 55, 0.05) 100%);
+    padding: 15px 20px;
+    margin: 12px 0;
+    border-radius: 10px;
+    border-left: 4px solid #d4af37;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.status-section > p:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(212, 175, 55, 0.1) 100%);
+}
+
+.status-section > p strong {
+    color: #d4af37;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    min-width: 180px;
+}
+
+.status-section > p span {
+    color: #c9a961;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.info-item {
+    padding: 10px;
+    background: rgba(26, 26, 26, 0.5);
+    border-radius: 8px;
+}
+
+.info-item strong {
+    color: #d4af37;
+    margin-right: 8px;
+}
+
+/* LIVELLO FORNITURE */
+.supply-items {
+    display: grid;
+    gap: 15px;
+}
+
+.supply-item {
+    display: grid;
+    grid-template-columns: 150px 1fr 50px;
+    align-items: center;
+    gap: 15px;
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(212, 175, 55, 0.05) 100%);
+    padding: 15px 20px;
+    border-radius: 10px;
+    border-left: 4px solid #d4af37;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.supply-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(212, 175, 55, 0.1) 100%);
+}
+
+.supply-item strong {
+    color: #d4af37;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.progress-bar {
+    background: rgba(26, 26, 26, 0.8);
+    height: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid rgba(212, 175, 55, 0.3);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    transition: width 0.3s ease;
+    box-shadow: inset 0 -2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar.warning .progress {
+    background: linear-gradient(135deg, #c9a961 0%, #d4af37 100%);
+}
+
+.supply-item span:last-child {
+    color: #c9a961;
+    font-weight: 700;
+    font-size: 15px;
+    text-align: right;
+}
+
+/* GUASTI */
+.maintenance-status {
+    margin-top: 20px;
+}
+
+.maintenance-items {
+    display: grid;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.maintenance-items li {
+    padding: 15px;
+    border-radius: 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+.maintenance-items li.severity-critical {
+    background-color: rgba(239, 68, 68, 0.15);
+    border: 2px solid #dc2626;
+    color: #dc2626;
+}
+
+.maintenance-items li.severity-high {
+    background-color: rgba(251, 191, 36, 0.15);
+    border: 2px solid #d97706;
+    color: #d97706;
+}
+
+.maintenance-items li.severity-medium {
+    background-color: rgba(251, 191, 36, 0.15);
+    border: 2px solid #d97706;
+    color: #d97706;
+}
+
+.maintenance-items li.severity-low {
+    background-color: rgba(134, 239, 172, 0.15);
+    border: 2px solid #16a34a;
+    color: #16a34a;
+}
+
+.maintenance-item {
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* PANNELLO DETTAGLI */
+.machine-details-panel {
+    position: relative;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    max-width: 1200px;
+    animation: slideDown 0.3s ease-out;
+    border: 3px solid #d4af37;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.details-panel-header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #d4af37;
+    padding: 20px 30px;
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.details-panel-header h2 {
+    margin: 0;
+    font-size: 24px;
+    color: #d4af37;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.btn-close-panel {
+    background: transparent;
+    border: none;
+    color: #d4af37;
+    font-size: 28px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.btn-close-panel:hover {
+    color: #f4d03f;
+}
+
+.details-panel-body {
+    padding: 30px;
+}
+
+.details-section {
+    margin-bottom: 30px;
+}
+
+.details-section:last-child {
+    margin-bottom: 0;
+}
+
+.details-section h3 {
+    color: #1a1a1a;
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+}
+
+.details-panel-body .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.details-panel-body .info-item {
+    background: rgba(212, 175, 55, 0.05);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    border-left: 3px solid #d4af37;
+    color: #1a1a1a;
+}
+
+.details-panel-body .info-item strong {
+    color: #1a1a1a;
+    margin-right: 8px;
+    font-weight: 700;
+}
+
+.supplies-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.supply-detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.supply-detail-label {
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+.supply-bar-large {
+    width: 100%;
+    height: 24px;
+    background: rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.supply-fill-large {
+    height: 100%;
+    transition: width 0.5s ease;
+    border-radius: 12px;
+}
+
+.supply-fill-large.high {
+    background: linear-gradient(90deg, #d4af37, #f4d03f);
+}
+
+.supply-fill-large.medium {
+    background: linear-gradient(90deg, #f4d03f, #c9a961);
+}
+
+.supply-fill-large.low {
+    background: linear-gradient(90deg, #c9a961, #d4af37);
+}
+
+.supply-detail-value {
+    text-align: center;
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+.guasti-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.guasto-item {
+    background: white;
+    padding: 16px;
+    border-radius: 12px;
+    border-left-width: 4px;
+    border-left-style: solid;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.guasto-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.guasto-item.high {
+    border-left-color: #dc2626;
+    border-left-width: 4px;
+}
+
+.guasto-item.medium {
+    border-left-color: #d97706;
+    border-left-width: 4px;
+}
+
+.guasto-item.low {
+    border-left-color: #16a34a;
+    border-left-width: 4px;
+}
+
+.guasto-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.guasto-code {
+    font-weight: 700;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+.guasto-severity {
+    font-weight: 600;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.guasto-severity.high {
+    background: rgba(239, 68, 68, 0.15);
+    color: #dc2626;
+    border: 2px solid #dc2626;
+}
+
+.guasto-severity.medium {
+    background: rgba(251, 191, 36, 0.15);
+    color: #d97706;
+    border: 2px solid #d97706;
+}
+
+.guasto-severity.low {
+    background: rgba(134, 239, 172, 0.15);
+    color: #16a34a;
+    border: 2px solid #16a34a;
+}
+
+.guasto-description {
+    margin: 8px 0;
+    color: #1a1a1a;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.guasto-timestamp {
+    color: #c9a961;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.action-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.action-buttons .btn-primary {
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+}
+
+.action-buttons .btn-warning {
+    flex: 1;
+    min-width: 250px;
+    max-width: 400px;
+    background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+    color: white;
+    border: 2px solid #d97706;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-buttons .btn-warning:hover {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    box-shadow: 0 4px 12px rgba(217, 119, 6, 0.4);
+    transform: translateY(-2px);
+}
+
+.action-buttons .btn-warning:disabled {
+    background: #6b7280;
+    border-color: #6b7280;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.btn-ripristina-forniture,
+.btn-risolvi-guasti {
+    background: linear-gradient(135deg, #d4af37 0%, #f4d03f 100%);
+    color: #1a1a1a;
+    border: none;
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-ripristina-forniture:hover,
+.btn-risolvi-guasti:hover {
+    background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%);
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .supply-item {
+        grid-template-columns: 100px 1fr 40px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+}
+

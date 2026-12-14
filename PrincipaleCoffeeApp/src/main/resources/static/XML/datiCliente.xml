@@ -1,0 +1,7 @@
+<cliente>
+    <id>#CA123</id>
+    <nome>Andrea Coffaro</nome>
+    <credito>10.00</credito>
+    <connesso>true</connesso>
+</cliente>
+

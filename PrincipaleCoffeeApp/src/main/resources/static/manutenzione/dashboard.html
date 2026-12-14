@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Manutenzione - Coffee cApp UniPA</title>
+    <link rel="stylesheet" href="/assets/css/common.css">
+    <link rel="stylesheet" href="/assets/css/manutenzione.css">
+</head>
+<body class="dashboard-body">
+<div class="dashboard-container">
+    <!-- Header -->
+    <header class="dashboard-header">
+        <div class="header-left">
+            <div class="logo-flex">
+                <svg class="logo-icon" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M144 32S94.11 69.4 96 96c1.604 22.57 44.375 25.665 48 48 1.91 11.772-16 32-16 32s48-25.373 48-48-42.8-25.978-48-48c-3.875-16.414 16-48 16-48zm80 0s-49.89 37.4-48 64c1.604 22.57 44.375 25.665 48 48 1.91 11.772-16 32-16 32s48-25.373 48-48-42.8-25.978-48-48c-3.875-16.414 16-48 16-48zm80 0s-49.89 37.4-48 64c1.604 22.57 44.375 25.665 48 48 1.91 11.772-16 32-16 32s48-25.373 48-48-42.8-25.978-48-48c-3.875-16.414 16-48 16-48zM73.293 201c1.43 63.948 18.943 179.432 74.707 238h152c55.764-58.568 73.278-174.052 74.707-238H73.293zm319.598.445c-.186 9.152-.652 19.252-1.472 30.057C419.312 235.162 441 259.142 441 288c0 31.374-25.626 57-57 57-4.387 0-8.656-.517-12.764-1.465-2.912 9.62-6.176 19.165-9.84 28.51C368.602 373.97 376.176 375 384 375c48.155 0 87-38.845 87-87 0-45.153-34.153-82.12-78.11-86.555zM42.763 457c1.507 5.193 3.854 11.2 6.955 16.37 2.637 4.394 5.69 8.207 8.428 10.58C60.882 486.32 63 487 64 487h320c1 0 3.118-.678 5.855-3.05 2.738-2.373 5.79-6.186 8.428-10.58 3.1-5.17 5.448-11.177 6.955-16.37H42.762z"/>
+                </svg>
+                <h1>CoffeeApp</h1>
+            </div>
+        </div>
+        <button class="btn-logout">Esci</button>
+    </header>
+
+    <div class="personal-data">
+        <div class="user-details">
+            <p id="idManutenzione" class="idCliente">#MAN000</p>
+            <p class="ruolo">Addetto Manutenzione</p>
+            <p id="nomeManutenzione" class="username">-</p>
+        </div>
+    </div>
+
+    <!-- Sezione ricerca distributore -->
+    <section class="search-section">
+        <h2>Verifica Distributore</h2>
+        <div class="search-form">
+            <div class="form-group">
+                <label for="machine-id-input">ID Distributore</label>
+                <input
+                        type="text"
+                        id="machine-id-input"
+                        placeholder="es. DIST001 o DIST002"
+                        autocomplete="off"
+                        required>
+            </div>
+            <button id="verifica-stato" class="btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                Verifica Stato
+            </button>
+        </div>
+    </section>
+
+    <!-- Sezione stato distributore (dinamica) - PREMIUM STYLE -->
+    <section class="status-section machine-details-panel" id="machine-details" style="display: none;">
+        <div class="section-header details-panel-header">
+            <h2>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+                Distributore <span id="machine-id">-</span>
+            </h2>
+            <button class="btn-close-panel" onclick="document.getElementById('machine-details').style.display='none'">×</button>
+        </div>
+
+        <div class="details-panel-body">
+            <div class="details-section">
+                <h3>Informazioni Generali</h3>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Posizione:</strong>
+                        <span id="machine-location">-</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Modello:</strong>
+                        <span id="machine-model">-</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Stato:</strong>
+                        <span id="machine-status" class="status-badge">-</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Installazione:</strong>
+                        <span id="last-maintenance">-</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="details-section supplies-status">
+                <h3>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;">
+                        <path d="M20 7h-9"></path>
+                        <path d="M14 17H5"></path>
+                        <circle cx="17" cy="17" r="3"></circle>
+                        <circle cx="7" cy="7" r="3"></circle>
+                    </svg>
+                    Livello Forniture
+                </h3>
+                <div id="supplies-list" class="supplies-detail-grid">
+                    <!-- I dati delle forniture verranno inseriti qui dal JS -->
+                </div>
+            </div>
+
+            <div class="details-section maintenance-status">
+                <h3>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    Guasti Rilevati
+                </h3>
+                <ul id="faults-list" class="guasti-list">
+                    <!-- I dati dei guasti verranno inseriti qui dal JS -->
+                </ul>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn-warning btn-metti-manutenzione" style="display: none;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;">
+                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                    </svg>
+                    Metti in Manutenzione
+                </button>
+                <button class="btn-primary btn-manutenzione-completata" style="display: none;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 8px;">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                        <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                    </svg>
+                    Segna Manutenzione come Completata
+                </button>
+            </div>
+        </div>
+    </section>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="/assets/js/manutenzioneJS/manutenzione.js"></script>
+</body>
+</html>

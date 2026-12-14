@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<maintenanceUser>
+    <id>MAN001</id>
+    <name>Andrea Bianchi</name>
+    <username>g.bianchi</username>
+    <email>giuseppe.bianchi@unipa.it</email>
+    <phone>+39 333 1111111</phone>
+    <zone>Zona A</zone>
+    <status>active</status>
+</maintenanceUser>

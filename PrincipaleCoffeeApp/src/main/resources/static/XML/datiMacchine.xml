@@ -1,0 +1,160 @@
+<!-- Questo Codice non viene utilizzato, prendo i dati dal Database -->
+
+<?xml versi.0" encoding="UTF-8"?>
+<coffeeMachinesSystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                      xsi:noNamespaceSchemaLocation="schema.xsd">
+
+    <lastUpdate>2025-10-28T15:30:00</lastUpdate>
+
+    <machines>
+        <!-- Macchina 1: Attiva ottima -->
+        <machine>
+            <id>DIST001</id>
+            <location>Campus Sportivo</location>
+            <model>Coffee Basic</model>
+            <status>active</status>
+            <supplies>
+                <caffe>91</caffe>
+                <latte>88</latte>
+                <cioccolato>76</cioccolato>
+                <zucchero>82</zucchero>
+                <bicchieri>85</bicchieri>
+                <acqua>89</acqua>
+            </supplies>
+            <faults/>
+            <lastMaintenance>2025-10-28</lastMaintenance>
+        </machine>
+
+        <!-- Macchina 2: Attiva con due guasti -->
+        <machine>
+            <id>DIST002</id>
+            <location>Edificio 19</location>
+            <model>Coffee Pro Deluxe</model>
+            <status>active</status>
+            <supplies>
+                <caffe>85</caffe>
+                <latte>45</latte>
+                <cioccolato>15</cioccolato>
+                <zucchero>92</zucchero>
+                <bicchieri>60</bicchieri>
+                <acqua>78</acqua>
+            </supplies>
+            <faults>
+                <fault>
+                    <code>WARN001</code>
+                    <description>Livello cioccolato basso</description>
+                    <severity>low</severity>
+                    <timestamp>2025-10-28T09:15:00</timestamp>
+                </fault>
+                <fault>
+                    <code>WARN002</code>
+                    <description>Temperatura caldaia leggermente alta</description>
+                    <severity>low</severity>
+                    <timestamp>2025-10-28T08:30:00</timestamp>
+                </fault>
+            </faults>
+            <lastMaintenance>2025-10-25</lastMaintenance>
+        </machine>
+
+        <!-- Macchina 3: In manutenzione con guasti critici -->
+        <machine>
+            <id>DIST003</id>
+            <location>Biblioteca Centrale</location>
+            <model>Coffee Pro Deluxe</model>
+            <status>maintenance</status>
+            <supplies>
+                <caffe>8</caffe>
+                <latte>12</latte>
+                <cioccolato>5</cioccolato>
+                <zucchero>18</zucchero>
+                <bicchieri>22</bicchieri>
+                <acqua>35</acqua>
+            </supplies>
+            <faults>
+                <fault>
+                    <code>ERR501</code>
+                    <description>Errore sistema erogazione</description>
+                    <severity>critical</severity>
+                    <timestamp>2025-10-27T18:20:00</timestamp>
+                </fault>
+                <fault>
+                    <code>WARN003</code>
+                    <description>Forniture multiple sotto soglia minima</description>
+                    <severity>high</severity>
+                    <timestamp>2025-10-27T16:45:00</timestamp>
+                </fault>
+                <fault>
+                    <code>ERR401</code>
+                    <description>Malfunzionamento pompa acqua</description>
+                    <severity>high</severity>
+                    <timestamp>2025-10-27T14:10:00</timestamp>
+                </fault>
+            </faults>
+            <lastMaintenance>2025-10-20</lastMaintenance>
+        </machine>
+
+        <!-- Macchina 4: Inattiva -->
+        <machine>
+            <id>DIST004</id>
+            <location>Edificio 16 - Ingresso</location>
+            <model>Coffee Basic</model>
+            <status>inactive</status>
+            <supplies>
+                <caffe>0</caffe>
+                <latte>0</latte>
+                <cioccolato>0</cioccolato>
+                <zucchero>0</zucchero>
+                <bicchieri>0</bicchieri>
+                <acqua>0</acqua>
+            </supplies>
+            <faults/>
+            <lastMaintenance>2025-10-15</lastMaintenance>
+        </machine>
+        <!-- Macchina 5: Attiva con forniture basse -->
+        <machine>
+            <id>DIST005</id>
+            <location>Biblioteca - Piano 2</location>
+            <model>Coffee Standard</model>
+            <status>active</status>
+            <supplies>
+                <caffe>25</caffe>
+                <latte>18</latte>
+                <cioccolato>42</cioccolato>
+                <zucchero>15</zucchero>
+                <bicchieri>30</bicchieri>
+                <acqua>55</acqua>
+            </supplies>
+            <faults>
+                <fault>
+                    <code>WARN-003</code>
+                    <description>Livello forniture criticamente basso</description>
+                    <severity>high</severity>
+                </fault>
+            </faults>
+            <lastMaintenance>2025-10-20</lastMaintenance>
+        </machine>
+
+        <!-- Macchina 6: Attiva nuova installazione -->
+        <machine>
+            <id>DIST006</id>
+            <location>Mensa - Entrata Nord</location>
+            <model>Coffee Pro Deluxe</model>
+            <status>active</status>
+            <supplies>
+                <caffe>100</caffe>
+                <latte>98</latte>
+                <cioccolato>95</cioccolato>
+                <zucchero>100</zucchero>
+                <bicchieri>100</bicchieri>
+                <acqua>97</acqua>
+            </supplies>
+            <faults/>
+            <lastMaintenance>2025-10-28</lastMaintenance>
+        </machine>
+
+
+
+
+    </machines>
+
+</coffeeMachinesSystem>
