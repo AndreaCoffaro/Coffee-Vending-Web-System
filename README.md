@@ -50,29 +50,21 @@ della posizione e dei guasti.
 - Maven
 - Apache Tomcat
 
-## Database
+## Avvio locale
 
-Il file database/DatabaseProgettoWS.sql contiene
-la struttura originale dei database del progetto.
+Servono Java 17, Maven 3.9, MySQL 8 e Tomcat 11. Eseguire i comandi dalla radice del progetto. Usare un server MySQL locale dedicato, con i nomi dei database ancora liberi.
 
-## Installazione
+1. Preparare MySQL con `mysql -u root -p < database/DatabaseProgettoWS.sql`. Lo script crea due database e un distributore dimostrativo. Non elimina database né importa account personali.
+2. Configurare `DB_USER` e `DB_PASSWORD` per entrambi i processi, con accesso ai due database su localhost, porta 3306. In Bash si può usare `read -rs -p "Password MySQL " DB_PASSWORD` e poi `export DB_PASSWORD`. Se si usa un utente diverso da root, esportare anche `DB_USER`.
+3. Compilare il monitoraggio con `mvn -f MonitoraggioCoffeeApp/pom.xml clean verify`. Distribuire `MonitoraggioCoffeeApp/target/monitoraggioCoffeApp_war_exploded.war` in `webapps/` di Tomcat configurato sulla porta 8081. Mantenere il nome del WAR per rispettare il percorso usato dal frontend.
+4. Avviare Tomcat con le variabili del punto 2. Verificare che il contesto `/monitoraggioCoffeApp_war_exploded` sia stato distribuito.
+5. Eseguire `mvn -f PrincipaleCoffeeApp/pom.xml clean verify` e poi `mvn -f PrincipaleCoffeeApp/pom.xml spring-boot:run`. Aprire [l'applicazione principale](http://localhost:8080). Il test di avvio Spring richiede MySQL configurato.
 
-Installare Java 17, Maven, MySQL e un server
-compatibile con Jakarta Servlet 6.1.
+## Verifica dei dati
 
-Configurare i database e i parametri di connessione
-prima di avviare le applicazioni.
+Dopo l'importazione entrambe le query devono restituire DEMO001.
 
-### Applicazione principale
-
-    cd PrincipaleCoffeeApp
-    mvn clean package
-    mvn spring-boot:run
-
-### Applicazione di monitoraggio
-
-    cd MonitoraggioCoffeeApp
-    mvn clean package
-
-Distribuire il file WAR generato sul server applicativo.
-
+```sql
+SELECT codice_distributore FROM database_principale.distributori;
+SELECT codice_distributore FROM database_monitoraggio.distributori;
+```
